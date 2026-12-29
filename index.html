@@ -1,0 +1,579 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>A Letter For You, Micah ❤️</title>  
+
+<style>  
+    * {  
+        margin: 0;  
+        padding: 0;  
+        box-sizing: border-box;  
+    }  
+
+    body {  
+        min-height: 100vh;  
+        font-family: "Georgia", serif;  
+
+        background: linear-gradient(  
+            135deg,  
+            #24112f,  
+            #4b1f4f,  
+            #7a285c,  
+            #d65f86  
+        );  
+
+        display: flex;  
+        justify-content: center;  
+        align-items: center;  
+
+        overflow-x: hidden;  
+
+        color: #4a2630;  
+    }  
+
+    .container {  
+        width: 90%;  
+        max-width: 750px;  
+
+        text-align: center;  
+
+        padding: 30px;  
+    }  
+
+    /* FLOATING HEARTS */  
+
+    .heart {  
+        position: fixed;  
+
+        bottom: -30px;  
+
+        font-size: 25px;  
+
+        animation: float 6s linear infinite;  
+
+        opacity: 0.8;  
+
+        pointer-events: none;  
+    }  
+
+    @keyframes float {  
+
+        0% {  
+            transform:  
+                translateY(0)  
+                rotate(0deg);  
+
+            opacity: 0;  
+        }  
+
+        20% {  
+            opacity: 1;  
+        }  
+
+        100% {  
+            transform:  
+                translateY(-110vh)  
+                rotate(360deg);  
+
+            opacity: 0;  
+        }  
+    }  
+
+    /* TITLE */  
+
+    .title {  
+        color: white;  
+
+        font-size: 42px;  
+
+        margin-bottom: 25px;  
+
+        text-shadow:  
+            0 4px 10px  
+            rgba(0,0,0,0.3);  
+    }  
+
+    /* LETTER CARD */  
+
+    .envelope {  
+        background: #fff8fa;  
+
+        border-radius: 20px;  
+
+        padding: 35px;  
+
+        box-shadow:  
+            0 15px 40px  
+            rgba(0,0,0,0.3);  
+
+        transition: 0.5s;  
+    }  
+
+    .envelope:hover {  
+        transform: translateY(-5px);  
+    }  
+
+    /* INTRO */  
+
+    .intro {  
+        font-size: 20px;  
+
+        margin-bottom: 20px;  
+
+        line-height: 1.6;  
+    }  
+
+    /* HER PICTURE */  
+
+    .photo-container {  
+        display: flex;  
+
+        justify-content: center;  
+
+        margin: 20px 0 28px;  
+    }  
+
+    .photo-container img {  
+        width: 220px;  
+
+        height: 280px;  
+
+        object-fit: cover;  
+
+        border-radius: 15px;  
+
+        border: 6px solid white;  
+
+        box-shadow:  
+            0 10px 30px  
+            rgba(0,0,0,0.25);  
+
+        transition: 0.3s;  
+    }  
+
+    .photo-container img:hover {  
+        transform: scale(1.03);  
+    }  
+
+    /* BUTTON */  
+
+    button {  
+        border: none;  
+
+        background: #ff4f81;  
+
+        color: white;  
+
+        padding: 14px 30px;  
+
+        border-radius: 30px;  
+
+        font-size: 17px;  
+
+        cursor: pointer;  
+
+        box-shadow:  
+            0 5px 15px  
+            rgba(255,79,129,0.4);  
+
+        transition: 0.3s;  
+    }  
+
+    button:hover {  
+        background: #e93669;  
+
+        transform: scale(1.05);  
+    }  
+
+    /* LETTER */  
+
+    #letter {  
+        display: none;  
+
+        text-align: left;  
+
+        margin-top: 30px;  
+
+        line-height: 1.8;  
+
+        font-size: 17px;  
+    }  
+
+    #letter p {  
+        margin-bottom: 20px;  
+    }  
+
+    /* HIGHLIGHTS */  
+
+    .highlight {  
+        text-align: center;  
+
+        font-size: 28px;  
+
+        color: #ff3970;  
+
+        font-weight: bold;  
+
+        margin: 25px 0;  
+    }  
+
+    /* SIGNATURE */  
+
+    .signature {  
+        text-align: right;  
+
+        font-style: italic;  
+
+        font-size: 18px;  
+
+        margin-top: 30px;  
+    }  
+
+    /* FINAL MESSAGE */  
+
+    .final {  
+        display: none;  
+
+        text-align: center;  
+
+        margin-top: 30px;  
+
+        font-size: 24px;  
+
+        color: #ff3970;  
+
+        font-weight: bold;  
+    }  
+
+    /* MOBILE */  
+
+    @media (max-width: 600px) {  
+
+        .title {  
+            font-size: 32px;  
+        }  
+
+        .envelope {  
+            padding: 25px;  
+        }  
+
+        #letter {  
+            font-size: 16px;  
+        }  
+
+        .photo-container img {  
+            width: 190px;  
+
+            height: 245px;  
+        }  
+    }  
+</style>
+
+</head>  <body>  <!-- BACKGROUND MUSIC -->  
+
+<audio id="backgroundMusic" loop>  
+
+    <source  
+        src="mahal-kita-micah.mp4"  
+        type="audio/mp4">  
+
+    Your browser does not support  
+    the audio element.  
+
+</audio>  
+
+
+<div class="container">  
+
+    <!-- TITLE -->  
+
+    <h1 class="title">  
+        💌 A Letter For You, Micah  
+    </h1>  
+
+
+    <div class="envelope">  
+
+        <!-- INTRO -->  
+
+        <p class="intro">  
+            There are a few things I really like  
+            and admire about you... ❤️  
+        </p>  
+
+
+        <!-- HER PICTURE -->  
+
+        <div class="photo-container">  
+
+            <img  
+                src="Iloveyou.jpg"  
+                alt="Micah">  
+
+        </div>  
+
+
+        <!-- OPEN BUTTON -->  
+
+        <button onclick="openLetter()">  
+
+            Open My Letter 💗  
+
+        </button>  
+
+
+        <!-- LETTER -->  
+
+        <div id="letter">  
+
+            <p>  
+                Dear <b>Micah</b>,  
+            </p>  
+
+
+            <p>  
+                I just wanted to write something  
+                about you and the things I genuinely  
+                like and appreciate about you.  
+            </p>  
+
+
+            <p>  
+                One of the things I really admire  
+                about you is how good you are at art.  
+                I like seeing how creative you are  
+                and how you can turn your ideas into  
+                something really nice.  
+            </p>  
+
+
+            <p>  
+                I also find it amazing how good you  
+                are at solving a Rubik's Cube.  
+                I honestly don't know how you can  
+                solve it like it's easy, but I really  
+                admire the patience and focus you  
+                have when doing it.  
+            </p>  
+
+
+            <p>  
+                Another thing I like about you is  
+                your emotional intelligence.  
+                You understand people's feelings and  
+                know how to handle different situations.  
+                That's something I genuinely respect  
+                about you.  
+            </p>  
+
+
+            <p>  
+                And of course, I really like how you  
+                make me laugh. Sometimes you don't  
+                even have to try, but somehow you  
+                still manage to make my day better.  
+            </p>  
+
+
+            <p>  
+                I also like how comfortable it feels  
+                talking to you. Even simple  
+                conversations can become memorable  
+                because of the kind of person you are.  
+            </p>  
+
+
+            <p>  
+                I guess what I like most is that  
+                you're not just talented. You have  
+                a personality that makes you enjoyable  
+                to be around, and the more I get to  
+                know you, the more I appreciate you.  
+            </p>  
+
+
+            <div class="highlight">  
+
+                I REALLY LIKE  
+                THE PERSON YOU ARE. ❤️  
+
+            </div>  
+
+
+            <p>  
+                I just wanted you to know that.  
+                Nothing complicated and nothing you  
+                have to respond to. I simply wanted  
+                to tell you the things I genuinely  
+                appreciate about you.  
+            </p>  
+
+
+            <p>  
+                Your creativity, your intelligence,  
+                your patience, your emotional  
+                intelligence, and especially the way  
+       c           you can make me laugh are some of  
+                the things that make you special  
+                to me.  
+            </p>  
+
+
+            <div class="highlight">  
+
+                You're genuinely someone  
+                I admire. 💗  
+
+            </div>  
+
+
+            <p>  
+                So yeah, that's basically it.  
+                I just wanted to put into words  
+                some of the things I've noticed  
+                and appreciated about you.  
+            </p>  
+
+
+            <!-- SIGNATURE -->  
+
+            <p class="signature">  
+
+                <b>  
+                    — Sarmiento  
+                </b>  
+
+            </p>  
+
+
+            <!-- FINAL MESSAGE -->  
+
+            <div  
+                class="final"  
+                id="finalMessage">  
+
+                Thank you for being you. ❤️  
+
+            </div>  
+
+        </div>  
+
+    </div>  
+
+</div>  
+
+
+<script>  
+
+    function openLetter() {  
+
+        const letter =  
+            document.getElementById("letter");  
+
+        const button =  
+            document.querySelector("button");  
+
+        const finalMessage =  
+            document.getElementById(  
+                "finalMessage"  
+            );  
+
+        const music =  
+            document.getElementById(  
+                "backgroundMusic"  
+            );  
+
+
+        /* SHOW LETTER */  
+
+        letter.style.display = "block";  
+
+        button.style.display = "none";  
+
+
+        /* START MUSIC */  
+
+        music.play().catch(function(error) {  
+
+            console.log(  
+                "Music could not start:",  
+                error  
+            );  
+
+        });  
+
+
+        /* FINAL MESSAGE */  
+
+        setTimeout(function() {  
+
+            finalMessage.style.display =  
+                "block";  
+
+        }, 5000);  
+
+    }  
+
+
+    /* FLOATING HEARTS */  
+
+    function createHeart() {  
+
+        const heart =  
+            document.createElement("div");  
+
+        heart.classList.add("heart");  
+
+
+        const hearts = [  
+
+            "❤️",  
+            "💕",  
+            "💗",  
+            "💖",  
+            "💘"  
+
+        ];  
+
+
+        heart.innerHTML =  
+            hearts[  
+                Math.floor(  
+                    Math.random() *  
+                    hearts.length  
+                )  
+            ];  
+
+
+        heart.style.left =  
+            Math.random() * 100 + "vw";  
+
+
+        heart.style.animationDuration =  
+            (Math.random() * 3 + 4) + "s";  
+
+
+        heart.style.fontSize =  
+            (Math.random() * 20 + 15) + "px";  
+
+
+        document.body.appendChild(heart);  
+
+
+        setTimeout(function() {  
+
+            heart.remove();  
+
+        }, 7000);  
+
+    }  
+
+
+    setInterval(  
+        createHeart,  
+        500  
+    );  
+</script>
+
+</body>  
+</html>
